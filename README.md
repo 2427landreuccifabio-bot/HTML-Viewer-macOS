@@ -1,3 +1,51 @@
+# HTML Viewer
+
+Native macOS app for viewing HTML files as a preview, built with Swift and WKWebView.
+
+---
+
+## Features
+
+- **Open HTML File** button on the home screen to instantly open a file
+- **Drag & Drop** — drag a .html or .htm file directly into the window
+- **Open With** — right-click any HTML file in Finder → *Open With → HTML Viewer*
+- **⌘O** — native file open dialog
+- **Navigation** — ◀, ▶, and ↺ buttons (visible only after opening a file)
+- **Full Rendering** via WKWebView (CSS, JavaScript, local images)
+- **Dark Mode** — adaptive toolbar with NSVisualEffectView
+
+---
+
+## Requirements
+
+| | |
+|---|---|
+| Operating System | macOS 12 Monterey or later |
+| Architecture | Apple Silicon (arm64) |
+| To compile | Swift 5.9+ / Xcode Command Line Tools |
+
+---
+
+## Installation
+
+1. Open `HTML Viewer.dmg`
+2. Drag **HTML Viewer.app** to the **Applications** folder
+
+---
+
+## Technologies
+
+- **Swift** — native macOS language, compiled with `swiftc`
+- **AppKit** — windows, toolbar, drag & drop, file open dialog
+- **WebKit / WKWebView** — HTML/CSS/JS rendering
+- **CoreGraphics / NSBezierPath** — vector icon generation
+
+---
+
+## License
+
+Personal project — free to use.
+
 
 # HTML Viewer
 
